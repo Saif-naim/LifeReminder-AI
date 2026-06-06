@@ -1,0 +1,6 @@
+{
+  "name": "LifeReminder AI",
+  "description": "Smart health companion and reminder app that helps you manage daily routines, sleep, food, meetings, and habits with AI suggestions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
